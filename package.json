@@ -9,5 +9,21 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module"
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coria2k2-alt/Proyecto-Node.js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/coria2k2-alt/Proyecto-Node.js/issues"
+  },
+  "homepage": "https://github.com/coria2k2-alt/Proyecto-Node.js#readme",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase": "^13.4.0",
+    "jsonwebtoken": "^9.0.3"
+  }
 }
