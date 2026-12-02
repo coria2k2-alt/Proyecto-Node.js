@@ -1,3 +1,4 @@
+
 import express from "express";
 import cors from "cors";
 import bodyParser from "body-parser";
@@ -9,12 +10,17 @@ import authRoutes from "./src/routes/auth.routes.js";
 // Cargar variables de entorno
 dotenv.config();
 
+// Crear aplicación Express
 const app = express();
-const PORT = process.env.PORT || 3000;
 
 // Middlewares globales
 app.use(cors());
 app.use(bodyParser.json());
+
+// Ruta principal para comprobar que funciona
+app.get("/", (req, res) => {
+  res.status(200).send("API Node.js funcionando correctamente");
+});
 
 // Rutas principales
 app.use("/api/products", productsRoutes);
@@ -28,7 +34,4 @@ app.use((req, res) => {
   });
 });
 
-// Iniciar servidor
-app.listen(PORT, () => {
-  console.log(`Servidor corriendo en http://localhost:${PORT}`);
-});
+export default app;
